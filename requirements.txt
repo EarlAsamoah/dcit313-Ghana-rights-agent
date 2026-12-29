@@ -1,0 +1,5 @@
+# Python 3.10 or newer
+pdfplumber==0.11.10   # reading the Act PDFs (data/make_chunks.py)
+pytest==9.1.1         # automated tests (tests/)
+# Earl: add the embedding and vector-store libraries here with exact versions,
+# e.g. sentence-transformers==X.Y.Z, faiss-cpu==X.Y.Z
